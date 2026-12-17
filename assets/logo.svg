@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1295 logo">
+<rect width="240" height="240" rx="48" fill="#04120c"/>
+<g>
+<rect x="34" y="52" width="28" height="34" fill="#059669"/><rect x="62" y="52" width="28" height="34" fill="#ecfdf5"/>
+<rect x="90" y="52" width="28" height="34" fill="#059669"/><rect x="118" y="52" width="28" height="34" fill="#ecfdf5"/>
+<rect x="146" y="52" width="28" height="34" fill="#059669"/><rect x="174" y="52" width="32" height="34" fill="#ecfdf5"/>
+<circle cx="48" cy="86" r="14" fill="#059669"/><circle cx="76" cy="86" r="14" fill="#ecfdf5"/>
+<circle cx="104" cy="86" r="14" fill="#059669"/><circle cx="132" cy="86" r="14" fill="#ecfdf5"/>
+<circle cx="160" cy="86" r="14" fill="#059669"/><circle cx="190" cy="86" r="14" fill="#ecfdf5"/>
+</g>
+<polygon points="86,112 154,112 172,132 172,182 68,182 68,132" fill="#fde68a"/>
+<circle cx="120" cy="126" r="8" fill="#04120c"/>
+<rect x="86" y="148" width="68" height="12" rx="6" fill="#10b981"/>
+<text x="120" y="220" text-anchor="middle" font-family="monospace" font-size="26" font-weight="700" fill="#ecfdf5">ARA 1295</text>
+</svg>

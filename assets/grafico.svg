@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Shop process health">
+<rect width="880" height="460" fill="#04120c"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#ecfdf5">ARA 1295 — Process health (0-100)</text>
+<text x="40" y="108" font-family="monospace" font-size="16" fill="#a7f3d0">Checkout</text><rect x="240" y="86" width="374.9" height="34" rx="9" fill="#10b981"/><text x="626.9" y="108" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">81.5 thriving</text>
+<text x="40" y="172" font-family="monospace" font-size="16" fill="#a7f3d0">Customer care</text><rect x="240" y="150" width="371.2" height="34" rx="9" fill="#10b981"/><text x="623.2" y="172" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">80.7 thriving</text>
+<text x="40" y="236" font-family="monospace" font-size="16" fill="#a7f3d0">Delivery</text><rect x="240" y="214" width="347.3" height="34" rx="9" fill="#10b981"/><text x="599.3" y="236" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">75.5 thriving</text>
+<text x="40" y="300" font-family="monospace" font-size="16" fill="#a7f3d0">Window display</text><rect x="240" y="278" width="322.0" height="34" rx="9" fill="#34d399"/><text x="574.0" y="300" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">70.0 stable</text>
+<text x="40" y="364" font-family="monospace" font-size="16" fill="#a7f3d0">Stockroom</text><rect x="240" y="342" width="167.0" height="34" rx="9" fill="#ef4444"/><text x="419.0" y="364" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">36.3 critical</text>
+</svg>
